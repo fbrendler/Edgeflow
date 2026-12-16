@@ -2,7 +2,7 @@
 **by Brendler™**
 
 **Um mouse e um teclado para todos os seus aparelhos.**
-KVM por software para Windows, Android e Fire TV: leve o cursor até a borda da tela e passe a controlar outro PC, celular, tablet ou TV, sem trocar de periférico.
+KVM por software para Windows, Android, Android TV e Fire TV Stick: leve o cursor até a borda da tela e passe a controlar outro PC, celular, tablet ou TV, sem trocar de periférico.
 
 **Página do projeto:** https://fbrendler.github.io/Edgeflow/
 **⬇️ Baixar:** [página da versão mais recente](https://github.com/fbrendler/Edgeflow/releases/latest)
