@@ -16,14 +16,13 @@ Na página da versão, em **Assets**:
 | Arquivo | Onde instalar |
 | --- | --- |
 | `Edgeflow-<versão>.exe` | Todos os PCs Windows (o mesmo programa serve para os dois modos) |
-| `Edgeflow-Android-<versão>.apk` | Celulares e tablets Android |
-| `Edgeflow-FireTV-<versão>.apk` | Fire TV Stick e outras TVs com Android (mesmo APK do Android) |
+| `Edgeflow-Android-<versão>.apk` | Celulares, tablets, Android TV e Fire TV Stick (um APK só para todos) |
 
 No Windows, o Edgeflow tem dois modos: **Modo Principal** (este PC tem o mouse e o teclado compartilhado) e **Modo Convidado** (este PC é controlado pelo outro). Na primeira abertura o programa pergunta qual usar, e o botão **Trocar modo** fica sempre visível.
 
 Use os arquivos da **mesma página de versão** em todos os aparelhos.
 
-**Atualização:** no Windows o Edgeflow avisa quando há versão nova e atualiza com a sua confirmação; no Android ele mostra um aviso e abre esta página.
+**Atualização:** no Windows o Edgeflow avisa quando há versão nova e atualiza com a sua confirmação; no Android, na Android TV e no Fire TV ele mostra um aviso e baixa o APK novo para você instalar por cima.
 
 **Requisitos:** Windows 10 ou 11 (64 bits), Android 7.0 ou mais novo e Fire OS 7 ou mais novo, todos na mesma rede local.
 
@@ -47,7 +46,7 @@ A instalação na TV é feita uma vez, pelo PC do servidor:
 3. No PC, com o IP da TV (**Configurações › Minha Fire TV › Sobre › Rede**):
    ```
    adb connect IP-DA-TV
-   adb install -r Edgeflow-FireTV-<versão>.apk
+   adb install -r Edgeflow-Android-<versão>.apk
    adb shell pm grant com.example.kvmclient android.permission.WRITE_SECURE_SETTINGS
    ```
    Na primeira conexão, a TV pergunta se permite a depuração: marque **Sempre permitir** e escolha **Permitir**.
